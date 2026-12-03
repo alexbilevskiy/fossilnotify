@@ -30,12 +30,14 @@ If there is no music playing, prints today's steps count retrieved from health c
   
 </details>
 
-## Pebble (beta)
+## Pebble
 **Note!** 
-Requires beta version of new pebble [officiall app](https://play.google.com/store/apps/details?id=coredevices.coreapp) >= 1.0.7.10  
-Also requires watchface modification, such as https://github.com/alexbilevskiy/halcyon
+Requires the new pebble [official app](https://play.google.com/store/apps/details?id=coredevices.coreapp) >= 1.0.7.10  
+Also requires a watchface supporting the phone-text widget keys, such as https://github.com/alexbilevskiy/halcyon (branch `master`).
 
-Works similar to fossil but doesn't use custom text widgets and instead interacts directly with watchface and outputs 4 lines of the same text.
+Works similar to fossil but doesn't use custom text widgets and instead interacts directly with the watchface: it sends the same 4 lines as AppMessage cstrings on keys 100–103 (`PHONE_TEXT_1..4`), up to 48 characters per line. In the watchface settings the lines are available as the "Phone: Line 1..4" widgets (`{phone1}`..`{phone4}` tokens) and can be assigned to any widget slot.
+
+The line contents match the fossil widget layout: line 1 = Telegram sender + unread count, line 2 = Telegram "Xc, Ym" summary, line 3 = music artist / steps count, line 4 = music title / total notification count.
 
 <details>
   <summary>no text:</summary>

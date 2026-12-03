@@ -33,10 +33,13 @@ import nodomain.freeyourgadget.fossilnotify.service.notificationlistener.Notific
 import nodomain.freeyourgadget.fossilnotify.ui.view_model.ViewModel.Companion.INTENT_UI_UPDATE
 import java.util.UUID
 
-const val SecondaryText0 = 18u
-const val SecondaryText1 = 19u
-const val SecondaryText2 = 20u
-const val SecondaryText3 = 21u
+// AppMessage keys for Halcyon Notif (https://github.com/alexbilevskiy/halcyon):
+// PHONE_TEXT_1..4 in the watchface's package.json. Must not collide with the
+// upstream setting keys 0-52.
+const val SecondaryText0 = 100u
+const val SecondaryText1 = 101u
+const val SecondaryText2 = 102u
+const val SecondaryText3 = 103u
 
 class GBService: ContextWrapper {
     companion object {
